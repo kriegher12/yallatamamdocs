@@ -37,7 +37,7 @@ SHELL = """<!doctype html>
       </ul>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-navy call" href="tel:+971544943146">+971 54 494 3146</a>
+      <a class="btn btn-navy call" href="tel:+971544943416">+971 54 494 3416</a>
       <button class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -63,7 +63,7 @@ SHELL = """<!doctype html>
       <h3>Contact</h3>
       <ul>
         <li>Dubai, United Arab Emirates</li>
-        <li>Phone: <a href="tel:+971544943146">+971 54 494 3146</a></li>
+        <li>Phone: <a href="tel:+971544943416">+971 54 494 3416</a></li>
         <li>Email: <a href="mailto:pro@yallatamamdocs.com">pro@yallatamamdocs.com</a></li>
       </ul>
     </div>
@@ -82,8 +82,8 @@ SHELL = """<!doctype html>
     <div>
       <h3>Connect</h3>
       <ul>
-        <li><a href="https://wa.me/971544943146" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="tel:+971544943146">Call us</a></li>
+        <li><a href="https://wa.me/971544943416" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="tel:+971544943416">Call us</a></li>
         <li><a href="mailto:pro@yallatamamdocs.com">Email us</a></li>
       </ul>
     </div>
@@ -101,7 +101,7 @@ SHELL = """<!doctype html>
 CONTACT_CARD = """<div class="info-card">
   <p><strong>Yalla Tamam Documents Clearing</strong></p>
   <p>Dubai, United Arab Emirates</p>
-  <p>Phone / WhatsApp: <a href="tel:+971544943146">+971 54 494 3146</a></p>
+  <p>Phone / WhatsApp: <a href="tel:+971544943416">+971 54 494 3416</a></p>
   <p>Email: <a href="mailto:pro@yallatamamdocs.com">pro@yallatamamdocs.com</a></p>
   <p>Website: <a href="https://www.yallatamamdocs.com/">www.yallatamamdocs.com</a></p>
 </div>"""
@@ -167,7 +167,7 @@ THANKS = """<h2 style="margin-top:0">We've received your message.</h2>
 <p>Thank you for contacting Yalla Tamam Documents Clearing. Our consultant will get back to you shortly, usually on the same working day.</p>
 <p>Need a faster answer? Message us directly on WhatsApp.</p>
 <p style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
-  <a class="btn btn-green" href="https://wa.me/971544943146" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  <a class="btn btn-green" href="https://wa.me/971544943416" target="_blank" rel="noopener">Chat on WhatsApp</a>
   <a class="btn btn-outline" href="/">Back to home</a>
 </p>"""
 

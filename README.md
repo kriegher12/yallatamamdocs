@@ -23,7 +23,7 @@ wrangler.jsonc            Worker config (assets-only, serves public/)
 
 ## Forms
 
-Both forms open WhatsApp (+971 54 494 3146) with the visitor's details pre-filled. There's no backend and
+Both forms open WhatsApp (+971 54 494 3416) with the visitor's details pre-filled. There's no backend and
 nothing is stored. To collect submissions by email instead, add a Worker script (`main` in wrangler.jsonc) that handles a POST route.
 
 ## Deploy
